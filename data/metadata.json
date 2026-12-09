@@ -1,0 +1,27 @@
+{
+  "seed_protein": "PCNA",
+  "proteins": [
+    "PCNA",
+    "RFC2",
+    "CCND1",
+    "MSH2",
+    "RPA1",
+    "CDK4",
+    "CCNE1",
+    "LIG1",
+    "POLD3",
+    "CDK2",
+    "SPRTN",
+    "PCLAF",
+    "CHAF1A",
+    "FEN1",
+    "MCM7",
+    "USP1",
+    "EXO1",
+    "DTL",
+    "GADD45A",
+    "RFC3",
+    "RFC4"
+  ],
+  "retrieved_at": "2026-12-09T00:19:06"
+}
