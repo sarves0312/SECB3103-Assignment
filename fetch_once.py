@@ -4,7 +4,7 @@ from src.alignment import build_msa, conservation_score, per_column_conservation
 from src.data_fetcher import TARGET_SPECIES, collect_assignment_dataset
 from src.network import generate_network, get_centralities
 
-SEED_PROTEIN = "PCNA"  # <-- Change to match the last digit of your matric number!
+SEED_PROTEIN = "SOD1"  
 
 
 def main():
